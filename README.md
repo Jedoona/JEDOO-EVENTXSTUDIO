@@ -27,5 +27,6 @@ It’s designed to help organizers create, manage, and promote events with a sle
 
 ---
 
-## 📂 Project Structure
+
+
 
